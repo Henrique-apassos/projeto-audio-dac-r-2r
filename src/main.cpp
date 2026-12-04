@@ -30,7 +30,7 @@ void setup() {
 
   // OCR1A = (16.000.000 / 8.000) - 1 = 1999
   // Dica: para testar em 16 kHz, mude OCR1A para 999 (e converta o áudio com -ar 16000)
-  OCR1A = 1999;
+  OCR1A = 999;
   TCCR1B |= (1 << WGM12);
   TCCR1B |= (1 << CS10);
   TIMSK1 |= (1 << OCIE1A);

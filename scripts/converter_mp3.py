@@ -1,9 +1,9 @@
 import numpy as np
 from pydub import AudioSegment
 
-ARQUIVO_ENTRADA = 'musica.mp3'
-ARQUIVO_SAIDA = 'musica.raw'
-TAXA_AMOSTRAGEM = 8000  # Deve bater com o Timer1 do Leonardo (8000 Hz -> OCR1A = 1999)
+ARQUIVO_ENTRADA = 'audio/megalovania-8-bit.mp3'
+ARQUIVO_SAIDA = 'audio/megalovania-8-bit.raw'
+TAXA_AMOSTRAGEM = 16000  # Deve bater com o Timer1 do Leonardo (8000 Hz -> OCR1A = 1999)
 
 def converter_mp3_para_8bits(entrada: str, saida: str, sample_rate: int):
     print(f"Carregando {entrada}...")
