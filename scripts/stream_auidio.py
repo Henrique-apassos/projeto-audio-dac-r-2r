@@ -2,7 +2,7 @@ import serial
 
 PORTA = '/dev/ttyACM0'  # No Linux costuma ser /dev/ttyACM0; no Windows, COM3, COM4, etc.
 BAUD_RATE = 250000      # Ignorado pela USB nativa do Leonardo, mas obrigatório no pyserial
-ARQUIVO = 'audio/megalovania-8-bit.mp3'
+ARQUIVO = 'audio/megalovania-8-bit.raw'
 CHUNK_SIZE = 256
 
 # timeout curto para detectar se o Leonardo já estava aguardando dados de uma execução anterior
